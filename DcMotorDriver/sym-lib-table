@@ -3,4 +3,5 @@
 	(lib (name "Transistor") (type "KiCad") (uri "${KIPRJMOD}/LIB_TPH1R403NL,L1Q/TPH1R403NL,L1Q/KiCad") (options "") (descr ""))
 	(lib (name "Motor Driver") (type "KiCad") (uri "${KIPRJMOD}/LIB_DRV8701ERGET/DRV8701ERGET/KiCad") (options "") (descr ""))
 	(lib (name "Actual Motor Driver") (type "KiCad") (uri "${KIPRJMOD}/LIB_DRV8701PRGER/DRV8701PRGER/KiCad") (options "") (descr ""))
+	(lib (name "npn BJT") (type "KiCad") (uri "${KIPRJMOD}/LIB_LS312-SOT-23/LS312-SOT-23/KiCad/LS312-SOT-23.kicad_sym") (options "") (descr ""))
 )

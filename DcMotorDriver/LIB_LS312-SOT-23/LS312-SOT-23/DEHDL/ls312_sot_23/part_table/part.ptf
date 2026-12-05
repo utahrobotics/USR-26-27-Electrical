@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'LS312_SOT_23'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET", "HEIGHT";
+{========================================================================================}
+ "Linear Systems", "LS312-SOT-23" (!) = "", "SOT95P280X145-6N", "SOT23 (6-Pin)", "", "", "", "", "Tightly Matched, Monolithic Dual, NPN Transistor", "https://cms.nacsemi.com/content/AuthDatasheets/linearsys/LS310_311_312_313.pdf", "1.45 mm"
+END_PART
+
+END.

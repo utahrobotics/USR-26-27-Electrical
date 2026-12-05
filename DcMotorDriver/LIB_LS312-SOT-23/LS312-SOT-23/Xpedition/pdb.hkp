@@ -1,0 +1,51 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "15772943/2/2.50/6/3/1"
+.Creator "SamacSys ECAD Model LS312-SOT-23"
+.Number "LS312-SOT-23"
+	..Name "LS312-SOT-23"
+		...Default
+	..Label "LS312-SOT-23"
+		...Default
+	..Desc "Tightly Matched, Monolithic Dual, NPN Transistor"
+	..RefPrefix "Q"
+	..TopCell "SOT95P280X145-6N"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Linear Systems",	"Text"
+	..Prop "Manufacturer_Part_Number",	"LS312-SOT-23",	"Text"
+	..Prop "Mouser Part Number",	"",	"Text"
+	..Prop "Mouser Price/Stock",	"",	"Text"
+	..Prop "Arrow Part Number",	"",	"Text"
+	..Prop "Arrow Price/Stock",	"",	"Text"
+	..Prop "Description",	"Tightly Matched, Monolithic Dual, NPN Transistor",	"Text"
+	..Prop "Datasheet Link",	"https://cms.nacsemi.com/content/AuthDatasheets/linearsys/LS310_311_312_313.pdf",	"Text"
+	..Prop "Height",	"1.45",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+		...SwapID	"P2"
+		...SwapID	"P3"
+		...SwapID	"P4"
+		...SwapID	"P5"
+	..Symbol	"SamacSys:LS312-SOT-23"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"B1"
+			....PinName	"E2"
+			....PinName	"B2"
+			....PinName	"C2"
+			....PinName	"E1"
+			....PinName	"C1"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"
+			....PinNumber	"3"
+			....PinNumber	"4"
+			....PinNumber	"5"
+			....PinNumber	"6"

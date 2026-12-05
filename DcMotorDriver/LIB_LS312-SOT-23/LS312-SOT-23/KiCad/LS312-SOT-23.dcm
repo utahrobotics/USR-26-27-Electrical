@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP LS312-SOT-23
+D Tightly Matched, Monolithic Dual, NPN Transistor
+K
+F https://cms.nacsemi.com/content/AuthDatasheets/linearsys/LS310_311_312_313.pdf
+$ENDCMP
+#
+#End Doc Library

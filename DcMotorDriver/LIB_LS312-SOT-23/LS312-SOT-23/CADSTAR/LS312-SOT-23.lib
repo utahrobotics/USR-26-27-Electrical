@@ -1,0 +1,18 @@
+.LS312-SOT-23 :1 ;Tightly Matched, Monolithic Dual, NPN Transistor
+SOT95P280X145-6N
+*STM Q
+*NGS
+*PLB 1="B1" 2="E2" 3="B2" 4="C2" 5="E1" 6="C1"
+*MXP 6
+*DFN LS312-SOT-23
+~!Manufacturer_Name (Linear Systems)
+~!Manufacturer_Part_Number (LS312-SOT-23)
+~!Mouser Part Number (-)
+~!Mouser Price/Stock (-)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (https://cms.nacsemi.com/content/AuthDatasheets/linearsys/LS310_311_312_313.pdf)
+~!Height (1.45mm)
+~!3D_Model (LS312-SOT-23)
+LS312-SOT-23
+1.1!U 2.1!U 3.1!U 6.1!U 5.1!U 4.1!U 

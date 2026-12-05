@@ -1,0 +1,9 @@
+Manufacturer=Linear Systems
+PartNumber=LS312-SOT-23
+PartCategory=Transistor
+PackageCategory=SOT23 (6-Pin)
+PinCount=6
+Version=1.1
+Released=2022-02-03 10:21:46
+Downloaded=2026-12-04 23:47:52
+3D=Y

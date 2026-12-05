@@ -661,7 +661,7 @@
         "uuid": "4d4d7902-5cd9-41ff-ac35-504e7e489c60"
       }
     ],
-    "used_designators": "Q1-4,Bulk1,J1-3,R1-7,IC1-2,#PWR1-15,C1-7,DriverIO1,MotorIO1",
+    "used_designators": "Q1-7,Bulk1,J1-3,R1-8,IC1-2,#PWR1-21,C1-7,DriverIO1,MotorIO1,D1",
     "variants": []
   },
   "sheets": [
