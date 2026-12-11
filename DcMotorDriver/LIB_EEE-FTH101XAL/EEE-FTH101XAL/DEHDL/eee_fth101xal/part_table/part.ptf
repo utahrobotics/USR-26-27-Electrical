@@ -1,0 +1,11 @@
+FILE_TYPE = MULTI_PHYS_TABLE;
+
+PART 'EEE_FTH101XAL'
+CLASS = DISCRETE
+{========================================================================================}
+:"MANUFACTURER_NAME", "MANUFACTURER_PART_NUMBER"= "PART_NUMBER", "JEDEC_TYPE", "PACK_TYPE", "MOUSER_PART_NUMBER", "MOUSER_PRICE/STOCK", "ARROW_PART_NUMBER", "ARROW_PRICE/STOCK", "DESCRIPTION", "DATASHEET";
+{========================================================================================}
+ "Panasonic", "EEE-FTH101XAL" (!) = "", "EEEHP1H4R7P", "Other", "667-EEE-FTH101XAL", "https://www.mouser.co.uk/ProductDetail/Panasonic/EEE-FTH101XAL?qs=vmHwEFxEFR%252BNutcOP%252Bqsmw%3D%3D", "", "", "Aluminum Electrolytic Capacitors - SMD 50VDC 100uF 20% 6x8mm AEC-Q200", "http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1269.pdf"
+END_PART
+
+END.

@@ -1,0 +1,9 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP EEE-FTH101XAL
+D Aluminum Electrolytic Capacitors - SMD 50VDC 100uF 20% 6x8mm AEC-Q200
+K
+F http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1269.pdf
+$ENDCMP
+#
+#End Doc Library

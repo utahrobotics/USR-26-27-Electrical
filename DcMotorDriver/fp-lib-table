@@ -3,4 +3,5 @@
 	(lib (name "Motor Driver") (type "KiCad") (uri "${KIPRJMOD}/LIB_DRV8701PRGER/DRV8701PRGER/KiCad") (options "") (descr ""))
 	(lib (name "FET") (type "KiCad") (uri "${KIPRJMOD}/LIB_TPH1R403NL,L1Q/TPH1R403NL,L1Q/KiCad") (options "") (descr ""))
 	(lib (name "BJT") (type "KiCad") (uri "${KIPRJMOD}/LIB_LS312-SOT-23/LS312-SOT-23/KiCad") (options "") (descr ""))
+	(lib (name "Big Capacitor") (type "KiCad") (uri "${KIPRJMOD}/LIB_EEE-FTH101XAL/EEE-FTH101XAL/KiCad") (options "") (descr ""))
 )

@@ -1,0 +1,9 @@
+Manufacturer=Panasonic
+PartNumber=EEE-FTH101XAL
+PartCategory=Capacitor Polarised
+PackageCategory=Other
+PinCount=2
+Version=6.4
+Released=2020-11-27 08:23:14
+Downloaded=2026-12-10 00:12:23
+3D=Y

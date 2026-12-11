@@ -1,0 +1,170 @@
+.FILETYPE CELL_LIBRARY
+.VERSION "02.50"
+.DATE "Thursday, December 10, 2026 12:12 AM"
+
+.UNITS MM
+
+.PACKAGE_CELL "EEEHP1H4R7P"
+ ..PACKAGE_GROUP DISCRETE_OTHER
+ ..MOUNT_TYPE SURFACE
+ ..NUMBER_LAYERS 12
+ ..PIN "1"
+  ...XY (0.000,-2.500)
+  ...PADSTACK "r320_160"
+  ...ROTATION 90.000
+  ...PIN_OPTIONS NONE
+ ..PIN "2"
+  ...XY (0.000,2.500)
+  ...PADSTACK "r320_160"
+  ...ROTATION 90.000
+  ...PIN_OPTIONS NONE
+ ..TEXT "Ref Des"
+  ...TEXT_TYPE REF_DES
+  ...DISPLAY_ATTR
+   ....XY (0.000,0.000)
+   ....TEXT_LYR SILKSCREEN_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST BOTTOM
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..TEXT "Part No"
+  ...TEXT_TYPE PARTNO
+  ...DISPLAY_ATTR
+   ....XY (0.000,0.000)
+   ....TEXT_LYR ASSEMBLY_MNT_LYR
+   ....DISPLAY_CONDITION ANY_MOUNT
+   ....HORZ_JUST LEFT
+   ....VERT_JUST TOP
+   ....HEIGHT 1.27
+   ....WIDTH 0.127
+   ....STROKE_WIDTH 0.127
+   ....ROTATION 0
+   ....FONT "VeriBest Gerber 0"
+   ....TEXT_OPTIONS NONE
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.1
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-2.000, -3.300)
+          (2.000, -3.300)
+          (2.000, -3.300)
+          (-2.000, -3.300)
+          (-2.000, -3.300)
+ ..PLACEMENT_OUTLINE
+  ...HEIGHT 0
+  ...UNDERSIDE_SPACE 0
+  ...DISPLAY_WIDTH 0
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (-4.300, 5.100)
+          (4.300, 5.100)
+          (4.300, -5.100)
+          (-4.300, -5.100)
+          (-4.300, 5.100)
+ ..ASSEMBLY_OUTLINE
+  ...DISPLAY_WIDTH 0.1
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.1
+   ....XY (2.000, -3.300)
+          (3.300, -2.250)
+          (3.300, 3.300)
+          (-3.300, 3.300)
+          (-3.300, -2.250)
+          (-2.000, -3.300)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (1.500, 3.300)
+          (3.300, 3.300)
+          (3.300, -2.250)
+          (2.000, -3.300)
+          (1.500, -3.300)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (-1.500, -3.300)
+          (-2.000, -3.300)
+          (-3.300, -2.250)
+          (-3.300, 3.300)
+          (-1.500, 3.300)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (0.000, -4.800)
+          (0.000, -4.800)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (0.000, -4.800, 0)
+           (-1.8041124150159E-16, -4.75, -0.05)
+           (0.000, -4.700, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (0.000, -4.700)
+          (0.000, -4.700)
+          (0.000, -4.700)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (0.000, -4.700, 0)
+           (-1.8041124150159E-16, -4.75, -0.05)
+           (0.000, -4.800, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (0.000, -4.800)
+          (0.000, -4.800)
+          (0.000, -4.800)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYARC_PATH
+   ....WIDTH 0.2
+   ....XYR (0.000, -4.800, 0)
+           (-1.8041124150159E-16, -4.75, -0.05)
+           (0.000, -4.700, 0)
+ ..SILKSCREEN_OUTLINE
+  ...OPTIONS NONE
+  ...SIDE MNT_SIDE
+  ...DISPLAY_CONDITION ANY_MOUNT
+  ...POLYLINE_PATH
+   ....WIDTH 0.2
+   ....XY (0.000, -4.700)
+          (0.000, -4.700)

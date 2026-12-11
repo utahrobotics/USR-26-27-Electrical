@@ -1,0 +1,39 @@
+.Filetype ASCII_PDB
+.Version "02.01"
+.Units MM
+.Notation SI
+
+.Job "13252905/2/2.50/2/2/1"
+.Creator "SamacSys ECAD Model EEE-FTH101XAL"
+.Number "EEE-FTH101XAL"
+	..Name "EEE-FTH101XAL"
+		...Default
+	..Label "EEE-FTH101XAL"
+		...Default
+	..Desc "Aluminum Electrolytic Capacitors - SMD 50VDC 100uF 20% 6x8mm AEC-Q200"
+	..RefPrefix "C"
+	..TopCell "EEEHP1H4R7P"
+	..BottomCell ""
+	..Prop "Type",	"1",	"Text"
+	..Prop "Manufacturer_Name",	"Panasonic",	"Text"
+	..Prop "Manufacturer_Part_Number",	"EEE-FTH101XAL",	"Text"
+	..Prop "Mouser Part Number",	"667-EEE-FTH101XAL",	"Text"
+	..Prop "Mouser Price/Stock",	"https://www.mouser.co.uk/ProductDetail/Panasonic/EEE-FTH101XAL?qs=vmHwEFxEFR%252BNutcOP%252Bqsmw%3D%3D",	"Text"
+	..Prop "Arrow Part Number",	"",	"Text"
+	..Prop "Arrow Price/Stock",	"",	"Text"
+	..Prop "Description",	"Aluminum Electrolytic Capacitors - SMD 50VDC 100uF 20% 6x8mm AEC-Q200",	"Text"
+	..Prop "Datasheet Link",	"http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1269.pdf",	"Text"
+	..Prop "Height",	"0",	"Real"
+	..SwapGroup	"gate1"
+		...SwapID	"P0"
+		...SwapID	"P1"
+	..Symbol	"SamacSys:EEE-FTH101XAL"
+		...Symbol_SwapGroup	"gate1"
+			....PinName	"+"
+			....PinName	"-"
+	..Slots
+		...Slot_SwapGroup	"gate1"
+			....SlotID	1
+			....SwapCode	0
+			....PinNumber	"1"
+			....PinNumber	"2"

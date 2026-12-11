@@ -1,0 +1,18 @@
+.EEE-FTH101XAL :1 ;Aluminum Electrolytic Capacitors - SMD 50VDC 100uF 20% 6x8mm AEC-Q200
+EEEHP1H4R7P
+*STM C
+*NGS
+*PLB 1="+" 2="-"
+*MXP 2
+*DFN EEE-FTH101XAL
+~!Manufacturer_Name (Panasonic)
+~!Manufacturer_Part_Number (EEE-FTH101XAL)
+~!Mouser Part Number (667-EEE-FTH101XAL)
+~!Link Mouser Price/Stock (https://www.mouser.co.uk/ProductDetail/Panasonic/EEE-FTH101XAL?qs=vmHwEFxEFR%252BNutcOP%252Bqsmw%3D%3D)
+~!Arrow Part Number (-)
+~!Arrow Price/Stock (-)
+~!Link Datasheet (http://industrial.panasonic.com/cdbs/www-data/pdf/RDE0000/RDE0000C1269.pdf)
+~!Height (-)
+~!3D_Model (EEE-FTH101XAL)
+EEE-FTH101XAL
+1.1!U 2.1!U 
