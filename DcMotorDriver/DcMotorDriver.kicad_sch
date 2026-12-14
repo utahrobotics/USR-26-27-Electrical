@@ -5482,7 +5482,7 @@
 		)
 		(uuid "0b8ec211-d794-4540-ac5d-c6ba520f7680")
 	)
-	(label "SNOut"
+	(label "SO"
 		(at 45.72 130.81 0)
 		(effects
 			(font
@@ -5612,7 +5612,7 @@
 		)
 		(uuid "853cbdcd-0c31-4202-80a7-188dc109118d")
 	)
-	(label "IN1"
+	(label "IN2"
 		(at 45.72 135.89 0)
 		(effects
 			(font
@@ -5642,7 +5642,7 @@
 		)
 		(uuid "963c9010-02e2-4ea5-8ea0-9752acedf4a3")
 	)
-	(label "IN2"
+	(label "IN1"
 		(at 45.72 138.43 0)
 		(effects
 			(font
@@ -5782,7 +5782,7 @@
 		)
 		(uuid "fd29bcf1-9c5a-4d3f-8f79-06d3a9dbc023")
 	)
-	(label "SO"
+	(label "SNOut"
 		(at 45.72 128.27 0)
 		(effects
 			(font
